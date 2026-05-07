@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sotogrande Soccer Camp</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.6; background-color: #f0f4f8; }
+        header { background: #004d99; color: white; padding: 2.5rem 1rem; text-align: center; }
+        .container { max-width: 850px; margin: 20px auto; padding: 20px; background: white; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        /* Introducción llamativa */
+        .intro-box { background: #fff9db; padding: 20px; border-radius: 10px; border: 1px solid #ffe066; margin-bottom: 25px; text-align: center; }
+        
+        /* Galería de fotos */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 1.5rem 0; }
+        .gallery-item { text-align: center; }
+        .gallery img { width: 100%; border-radius: 10px; object-fit: cover; height: 250px; border: 1px solid #ddd; background: #eee; }
+        
+        .info-card { background: #e7f1ff; border-left: 5px solid #004d99; padding: 20px; border-radius: 8px; margin-bottom: 25px; }
+        h2 { color: #004d99; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-top: 30px; }
+        
+        /* Tabla del Planning */
+        .planning-table { width: 100%; border-collapse: collapse; margin-top: 15px; background: #fff; font-size: 0.95rem; }
+        .planning-table th, .planning-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .planning-table th { background-color: #004d99; color: white; }
+        .break { background-color: #fff3cd; font-weight: bold; }
+        .pool { background-color: #d1ecf1; font-weight: bold; }
+
+        /* Formulario */
+        fieldset { border: 1px solid #ddd; padding: 20px; border-radius: 10px; background: #fff; margin-bottom: 15px; }
+        legend { font-weight: bold; padding: 0 10px; color: #004d99; }
+        label { display: block; margin-top: 10px; font-weight: bold; font-size: 0.9rem; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+        .medical-box { background: #fff5f5; border: 1px solid #ffcccc; }
+        
+        button { background: #28a745; color: white; padding: 18px; border: none; border-radius: 10px; width: 100%; font-size: 1.2rem; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        button:hover { background: #218838; }
+        footer { text-align: center; padding: 2rem; color: #888; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>⚽ Sotogrande Soccer Camp ⚽</h1>
+    <p>¡El verano donde el fútbol y la diversión se encuentran!</p>
+</header>
+
+<div class="container">
+    
+    <div class="intro-box">
+        <h2>¡Bienvenidos al Campus más divertido! 🚀</h2>
+        <p>En <strong>Sotogrande Soccer Camp</strong>, nuestra prioridad es que los niños aprendan fútbol pero, sobre todo, que disfruten al máximo. Cada día tendremos <strong>fruta fresca y snacks saludables</strong> para recuperar energía entre juegos. 🍎🍌</p>
+    </section>
+
+    <section>
+        <h2>Conoce a tus Monitores</h2>
+        <p><strong>Salva y Álvaro</strong> tienen 15 años y llevan jugando al fútbol desde los 3. Actualmente juegan en el <strong>Algeciras CF</strong> y cuentan con la experiencia de haber pasado por las canteras del <strong>Sevilla FC y el Cádiz CF</strong>.</p>
+        <p>Les apasiona enseñar, saben tratar con niños y quieren transmitir todo lo que han aprendido en equipos de élite. ¡Todo el campus está bajo la <strong>supervisión constante de un adulto</strong>!</p>
+    </section>
+
+    <!-- Galería con tu foto -->
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="monitores.jpg" alt="Salva y Álvaro" style="object-position: top;">
+            <p><strong>Salva y Álvaro</strong><br>Monitores</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://unsplash.com" alt="Piscina">
+            <p><strong>Piscina diaria</strong><br>¡Para refrescarse!</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://unsplash.com" alt="Playa">
+            <p><strong>Clausura</strong><br>¡Día en la Playa!</p>
+        </div>
+    </div>
+
+    <section>
+        <h2>🗓️ Planning Diario (09:30 - 13:00)</h2>
+        <table class="planning-table">
+            <tr><th>Hora</th><th>Actividad</th></tr>
+            <tr><td>09:30 - 09:45</td><td>Calentamiento dinámico y divertido.</td></tr>
+            <tr><td>09:45 - 10:45</td><td>Técnica individual y juegos de balón.</td></tr>
+            <tr class="break"><td>10:45 - 11:00</td><td>💧 Parada para agua y Snacks/Fruta.</td></tr>
+            <tr><td>11:00 - 11:45</td><td>Partidillos y competiciones por equipos.</td></tr>
+            <tr class="break"><td>11:45 - 12:15</td><td>🍎 Hora del Desayuno.</td></tr>
+            <tr><td>12:15 - 12:30</td><td>Torneo relámpago final.</td></tr>
+            <tr class="pool"><td>12:30 - 13:00</td><td>🏊 Piscina y juegos acuáticos.</td></tr>
+        </table>
+        <p><small>* El último día (9 de julio), celebraremos la despedida en la <strong>playa</strong>.</small></p>
+    </section>
+
+    <div class="info-card">
+        <h3>📍 Información General</h3>
+        <p>🗓️ <strong>Fechas:</strong> 29 de junio al 9 de julio en Sotogrande.</p>
+        <p>💰 <strong>Precios:</strong> 1 Semana: 70€ | 2 Semanas: 140€.</p>
+        <p>👕 <strong>Traer:</strong> Ropa deportiva, bañador, toalla y crema solar.</p>
+    </div>
+
+    <section>
+        <h2>📝 Formulario de Inscripción</h2>
+        <form>
+            <fieldset>
+                <legend>Datos del Jugador (7-12 años)</legend>
+                <label>Nombre del niño/a:</label>
+                <input type="text" placeholder="Nombre completo" required>
+                <label>Edad:</label>
+                <input type="number" placeholder="Edad" min="7" max="12" required>
+                <label>Semanas:</label>
+                <select required>
+                    <option value="1">1 Semana (70€)</option>
+                    <option value="2">2 Semanas (140€)</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="medical-box">
+                <legend style="color: #c00;">🩺 Ficha Médica y Alergias</legend>
+                <label>¿Alergias o intolerancias (Frutas, snacks, gluten...)?</label>
+                <textarea rows="3" placeholder="Indica aquí cualquier alergia o medicación..."></textarea>
+                <div style="margin-top: 15px; display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" style="width:auto;" required> <label style="margin:0;">Sabe nadar (actividad de piscina).</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contacto de Emergencia</legend>
+                <label>Nombre del tutor:</label>
+                <input type="text" placeholder="Padre/Madre" required>
+                <label>Teléfono móvil:</label>
+                <input type="tel" placeholder="Ej: 600 000 000" required>
+            </fieldset>
+
+            <button type="submit">¡ENVIAR INSCRIPCIÓN!</button>
+        </form>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Sotogrande Soccer Camp - ¡Nos vemos en el campo!</p>
+</footer>
+
+</body>
+</html>
